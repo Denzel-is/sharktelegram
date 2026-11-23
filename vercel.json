@@ -1,1 +1,15 @@
-https://github.com/Denzel-is/sharktelegram.git
+{
+    "builds": [
+        {
+            "src":"bot.py",
+            "use":"@vercel/python"
+        }
+    ],
+    "routes":[
+        {
+            "src" : "/(.*)",
+            "dest":"bot.py"
+        }
+    ]
+
+}
